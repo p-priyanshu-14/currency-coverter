@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currency converter</title>
+    <link rel="stylesheet", href="style.css">
+</head>
+<body>
+    <div class="container">
+    <h1>Currency Converter</h1>
+    <form action="click">
+        <div class="amount">
+            <p>Enter amount</p>
+            <input type="text" value="200">
+        </div>
+        <div class="dropdown">
+            <div class="from">
+                <p>FROM</p>
+                <div class="select-container">
+                <select name="from" id="from">
+
+                </select>
+                </div>
+                
+            </div>
+            <div class="to">
+                <p>TO</p>
+                <div class="select-container">
+                <select name="To" id="To">
+                
+                </select>
+                </div>
+            </div>
+        </div>
+        <div class="final-msg">1 USD = 93INR</div>
+        <button>Get exchange rate</button>
+    </form>
+    </div>
+    <script src="codes.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
